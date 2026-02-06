@@ -1,0 +1,28 @@
+<!ELEMENT hrExport (table, control)>
+
+<!ATTLIST hrExport 
+          table      CDATA #REQUIRED
+          exportedAt CDATA #REQUIRED>
+
+<!ELEMENT table (row+)>
+<!ELEMENT row (employee_id, first_name, last_name, email, phone_number, hire_date, job_id, salary, commission_pct, manager_id, department_id)>
+
+<!ELEMENT employee_id (#PCDATA)>
+<!ELEMENT first_name (#PCDATA)>
+<!ELEMENT last_name (#PCDATA)>
+<!ELEMENT email (#PCDATA)>
+<!ELEMENT phone_number (#PCDATA)>
+<!ELEMENT hire_date (#PCDATA)>
+<!ELEMENT job_id (#PCDATA)>
+<!ELEMENT salary (#PCDATA)>
+<!ELEMENT commission_pct (#PCDATA)>
+<!ELEMENT manager_id (#PCDATA)>
+<!ATTLIST manager_id xsi:nil NMTOKEN #IMPLIED>
+<!ELEMENT department_id (#PCDATA)>
+
+<!ELEMENT control (rowCount, columnCount, minId, maxId, checksum)>
+<!ELEMENT rowCount (#PCDATA)>
+<!ELEMENT columnCount (#PCDATA)>
+<!ELEMENT minId (#PCDATA)>
+<!ELEMENT maxId (#PCDATA)>
+<!ELEMENT checksum (#PCDATA)>
